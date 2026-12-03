@@ -1,0 +1,18 @@
+id,siklus,nama,kategori,harga,tanggal,aktif
+1,Bulanan,Netflix,STREAMING,54000.0,2026-12-25,True
+2,Bulanan,Spotify,STREAMING,55000.0,2026-12-22,True
+3,Bulanan,Disney+ Hotstar,STREAMING,39000.0,2026-12-03,True
+4,Bulanan,Vidio,STREAMING,29000.0,2026-12-10,False
+5,Bulanan,IndiHome,INTERNET,320000.0,2026-12-05,True
+6,Bulanan,Paket Data Telkomsel,INTERNET,75000.0,2026-12-28,True
+7,Bulanan,Google One,CLOUD,29000.0,2026-12-12,True
+8,Tahunan,iCloud+,CLOUD,310000.0,2027-03-15,True
+9,Tahunan,Dropbox,CLOUD,1500000.0,2027-06-20,False
+10,Bulanan,Canva Pro,PRODUKTIVITAS,65000.0,2026-12-02,True
+11,Tahunan,Microsoft 365,PRODUKTIVITAS,899000.0,2027-01-18,True
+12,Bulanan,Duolingo Plus,PRODUKTIVITAS,89000.0,2026-12-15,True
+13,Tahunan,Notion,PRODUKTIVITAS,480000.0,2027-02-10,True
+14,Bulanan,Xbox Game Pass,GAME,79000.0,2026-12-30,True
+15,Bulanan,PlayStation Plus,GAME,99000.0,2026-12-08,True
+16,Tahunan,Nintendo Online,GAME,320000.0,2027-04-05,True
+17,Tahunan,Mobile Legend,GAME,38000.0,2027-01-02,True
